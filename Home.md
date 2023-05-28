@@ -11,3 +11,49 @@ Performance of the work is divided into 4 phases. First one is just for requirem
 Secondly, the responsibility for that video game to function is the Unity environment. It is a particle program system for calibration of camera and projector to successfully analyze the interaction between physical and virtual space. Related with that second phase is the third one, which focuses on the communication of kinects and compatibility with Unity’s program. The OSC connection is introduced, what is the computer established to start, update and sendMessage. Each Kinect has a main computer connected with OSC connection. 
 
 The last main issue is the integration of the graphic content and prototype. It is time to set everything in motion to see if it works. It has been a great success to carry up the project to the next step, a further long-term application. Working with people is always a good idea to improve things they lack. It also helps one to improve things they have too much of, and the other way around.
+
+Marc Domenech López. Development of a full-body interaction videogame for children with Autism based on generative graphics and a Kinect-based tracking system. https://repositori.upf.edu/handle/10230/33071?locale-attribute=en
+
+RJ, L. (2008). Diagnosis of autism spectrum disorders in the first 3 years of life.
+
+London, E. (2007). The Role of the Neurobiologist in Redefining the Diagnosis of Autism. New York: Brain Pathology.
+
+Baird G, Cass H, & Slonims V. (2003). Diagnosis of autism. BMJ.
+
+Lord, Rutter, DiLavore, & Risi. (2001). Manual of Autism Diagnostic Observation Schedule (ADOS).
+
+Parés, N., Masri, P., van Wolferen , G., & Creed, C. (2005). Achieving Dialogue with Children with Severe Autism in an Adaptive Multisensory Interaction: The “MEDIATE” Project. IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS.
+
+Parés, N., & Parés , R. (s.f.). Interaction-Driven Virtual Reality Application Design A Particular Case: El Ball del Fanalet . UPF Audiovisual University Institute.
+
+Mora, J., Crowell, C., Parés , N., & Heaton , P. Lands of Fog: Helping Children with Autism in Social Interaction through a Full-Body Interactive Experience. Universitat Pompeu Fabra.
+
+Hoberman, P., Parés , N., & Parés , R. GALERIA VIRTUAL. El Ball del Fanalet. http://www.dtic.upf.edu/~gvirtual/lghtpls/lghtpl_c.htm
+
+EPSON EB-430 Data Sheet
+
+Kinect Sensor components. XBOX Support: https://support.xbox.com/en-TC/xbox360/kinect/kinect-sensor-components
+
+Meisner, J. (October de 2013). Collaboration, expertise produce enhanced sensing in Xbox One.The Official Microsoft Blog: https://blogs.technet.microsoft.com/microsoft_blog/2013/10/02/collaborationexpertise-produce-enhanced-sensing-in-xbox-one
+
+Szymczyk, M. How Does The Kinect 2 Compare To The Kinect 1? Zugara: http://zugara.com/how-does-the-kinect-2-compare-to-the-kinect-1
+
+Kinect System Requirements. Microsoft Developer Network: https://msdn.microsoft.com/en-us/library/dn782036.aspx?f=255&MSPPError=- 2147217396
+
+Blake, J., Echtler, F., Kerl, C., & Xiang, L. OpenKinect - Libfreenect2. Github: https://github.com/OpenKinect/libfreenect2/
+
+García, J. Unity OSC. GitHub: https://github.com/jorgegarcia/UnityOSC
+
+Unity - Game Engine. https://unity3d.com/
+
+Particle System. Unity documentation: https://docs.unity3d.com/Manual/PartSysWhatIs.html
+
+Mesh Renderer. Unity documentation: https://docs.unity3d.com/Manual/classMeshRenderer.html
+
+Collider. Unity documentation: https://docs.unity3d.com/Manual/CollidersOverview.html
+
+Author contact: 
+María Cortés Díaz 
+[maria.cortes04@estudiant.upf.edu]
+(mailto:maria.cortes04@estudiant.upf.edu) 
+Barcelona, Spain.
