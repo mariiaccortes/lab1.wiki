@@ -52,8 +52,68 @@ Mesh Renderer. Unity documentation: https://docs.unity3d.com/Manual/classMeshRen
 
 Collider. Unity documentation: https://docs.unity3d.com/Manual/CollidersOverview.html
 
-Author contact: 
+**Author contact:** 
 María Cortés Díaz 
 [maria.cortes04@estudiant.upf.edu]
 (mailto:maria.cortes04@estudiant.upf.edu) 
 Barcelona, Spain.
+
+**CODE**
+
+using System.Collections;
+using UnityEngine.Rendering;
+public class CubeClone : MonoBehaviour {
+
+private int cloneNumber=20;
+private Vector3[] position = new Vector3[20];
+Mesh mesh;
+Material mat;
+
+public GameObject obj;
+private GameObject[] clone = new GameObject[20];
+Matrix4x4[] matrix = new Matrix4x4[20];
+ShadowCastingMode castShadows;
+Matrix4x4[] matrix1 ;
+ShadowCastingMode castShadows1;
+public bool turnOnInstance = true;
+void Start () {
+for (int i = 0; i < cloneNumber; i++) {
+position[i] = new Vector3(Random.Range(-
+4,4), Random.Range(-2,7), Random.Range(-4, 4));
+}
+for (int i = 0; i < cloneNumber; i++) {
+clone[i] = Instantiate (obj, position[i], Quate
+rnion.identity);
+}
+
+mesh = GetComponent<MeshFilter> ().mesh;
+mat = GetComponent<Renderer> ().material;
+matrix = new Matrix4x4[2]{ obj.transform.localToWor
+ldMatrix, this.transform.localToWorldMatrix};
+castShadows = ShadowCastingMode.On;
+Graphics.DrawMeshInstanced (mesh, 0, mat, matrix, m
+atrix.Length, null, castShadows , true, 0, null);
+
+for (int i = 0; i < cloneNumber; i++) {
+matrix1=new Matrix4x4[2]{ clone[i].transform.lo
+calToWorldMatrix, this.transform.localToWorldMatrix};
+Graphics.DrawMeshInstanced (mesh, 0, mat, matri
+x1, matrix.Length, null, castShadows , true, 0, null);
+}
+
+void Update () {
+if (turnOnInstance) {
+mesh = GetComponent<MeshFilter> ().mesh;
+mat = GetComponent<Renderer> ().material;
+matrix = new Matrix4x4[2]{ obj.transform.localT
+oWorldMatrix, this.transform.localToWorldMatrix};
+castShadows = ShadowCastingMode.On;
+Graphics.DrawMeshInstanced (mesh, 0, mat, matri
+x, matrix.Length, null, castShadows , true, 0, null);
+    
+for (int i = 0; i < cloneNumber; i++) {
+matrix1=new Matrix4x4[2]{ clone[i].transfor
+m.localToWorldMatrix, this.transform.localToWorldMatrix};
+Graphics.DrawMeshInstanced (mesh, 0, mat, m
+atrix1, matrix.Length, null, castShadows , true, 0, null);
+}
